@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://owaisabbas.vercel.app/sitemap.xml
