@@ -206,6 +206,8 @@
   .proj-body{padding:24px; display:flex; flex-direction:column; gap:12px; flex:1;}
   .proj-body h3{font-family:var(--font-display); font-size:19px; font-weight:600;}
   .proj-body p{color:var(--text-dim); font-size:14px; flex:1;}
+  .proj-list{color:var(--text-dim); font-size:13.5px; flex:1; padding-left:18px; display:flex; flex-direction:column; gap:6px;}
+  .proj-list li{list-style:disc; line-height:1.5;}
   .proj-stack{display:flex; flex-wrap:wrap; gap:7px;}
   .proj-foot{display:flex; align-items:center; justify-content:space-between; margin-top:6px;}
   .proj-link{font-family:var(--font-mono); font-size:12.5px; color:var(--teal); display:flex; align-items:center; gap:6px;}
@@ -427,24 +429,16 @@
       <div class="proj-card reveal">
         <div class="proj-viz"><span class="proj-tagline">web scraping</span><canvas data-viz="bars"></canvas></div>
         <div class="proj-body">
-          <h3>Flipkart Mobile Phones Scraper</h3>
-          <p>Scraped live mobile phone listings from Flipkart — price, ratings, specs and reviews — then cleaned and structured the data for market and pricing comparison analysis.</p>
+          <h3>Flipkart Mobile Phones Web Scraper</h3>
+          <ul class="proj-list">
+            <li>Developed a Python web scraper using BeautifulSoup and Requests to extract mobile phone listing data from Flipkart.</li>
+            <li>Processed HTML content to identify and extract relevant product fields such as name, price, and ratings.</li>
+            <li>Structured and saved the scraped data into CSV format for further use and analysis.</li>
+            <li>Applied problem-solving skills to handle inconsistent page structures during the scraping process.</li>
+            <li>Published the project code on GitHub.</li>
+          </ul>
           <div class="proj-stack">
-            <span class="tag">Python</span><span class="tag">BeautifulSoup</span><span class="tag">Pandas</span>
-          </div>
-          <div class="proj-foot">
-            <a href="https://github.com/owaisabbas55" target="_blank" rel="noopener" class="proj-link">View on GitHub →</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="proj-card reveal">
-        <div class="proj-viz"><span class="proj-tagline">forecasting</span><canvas data-viz="line"></canvas></div>
-        <div class="proj-body">
-          <h3>Weather Forecast Analysis</h3>
-          <p>Pulled live weather data via API and analyzed temperature, humidity and precipitation trends to build a simple, readable forecast view.</p>
-          <div class="proj-stack">
-            <span class="tag">Python</span><span class="tag">API Integration</span><span class="tag">Matplotlib</span>
+            <span class="tag">Python</span><span class="tag">BeautifulSoup</span><span class="tag">Requests</span>
           </div>
           <div class="proj-foot">
             <a href="https://github.com/owaisabbas55" target="_blank" rel="noopener" class="proj-link">View on GitHub →</a>
@@ -456,9 +450,14 @@
         <div class="proj-viz"><span class="proj-tagline">EDA</span><canvas data-viz="scatter"></canvas></div>
         <div class="proj-body">
           <h3>Makeup Dataset Analysis</h3>
-          <p>Explored a cosmetics product dataset to uncover pricing patterns, brand distribution and rating trends through exploratory data analysis.</p>
+          <ul class="proj-list">
+            <li>Performed exploratory data analysis (EDA) on a makeup/cosmetics product dataset using Pandas and NumPy.</li>
+            <li>Cleaned and processed raw data to handle missing values and inconsistencies prior to analysis.</li>
+            <li>Created visualizations with Matplotlib and Seaborn to explore trends and relationships within the dataset.</li>
+            <li>Applied statistical concepts to interpret patterns and summarize key findings from the data.</li>
+          </ul>
           <div class="proj-stack">
-            <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Seaborn</span>
+            <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span>
           </div>
           <div class="proj-foot">
             <a href="https://github.com/owaisabbas55" target="_blank" rel="noopener" class="proj-link">View on GitHub →</a>
